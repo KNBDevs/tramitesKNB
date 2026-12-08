@@ -1,4 +1,4 @@
 export const EMAIL_CONFIG = {
-  to: "laboral@mesaredonda.es",
-  cc: "auxiliar.laboral@mesaredonda.es"
+  to: "laboral@empresa-ejemplo.es",
+  cc: "auxiliar.laboral@empresa-ejemplo.es"
 };
